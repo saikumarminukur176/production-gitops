@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: production-app
-          image: saikumarminukuri/production-app:initial
+          image: saikumarminukuri/production-app:ea3e1aab306e37771fa8cb257a425aba94200319
           ports:
             - containerPort: 5000
           readinessProbe:
